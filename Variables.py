@@ -30,4 +30,10 @@ if username == "admin" and password == "12345":
 else:
     print("Invalid credentials")
 
+saved_username = input("Enter the username: ")
+saved_password = input("Enter the password: ")
 
+if username == saved_username and password == saved_password:
+    print("login successful")
+else:
+    print("Invalid")
