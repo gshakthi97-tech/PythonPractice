@@ -1,0 +1,4 @@
+INFO: Application started successfully
+INFO: User login completed
+WARNING: Disk space low
+ERROR: Null pointer execption occurred
