@@ -1,0 +1,9 @@
+#check even or odd
+
+def even_odd(num):
+    if num % 2 == 0:
+        return "Even"
+    else:
+        return "odd"
+
+print(even_odd(7))
